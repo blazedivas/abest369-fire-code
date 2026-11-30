@@ -1,0 +1,10 @@
+# ABEST 369 Fire Code
+# Manual Order Arithmetic examples
+# Copyright 2026. All Rights Reserved.
+
+[(va(si, compute, 5 + 3 * 2))] (of)
+[(va(si, compute, 10 + 5 * 2))] (of)
+[(va(si, compute, 20 - 4 * 3))] (of)
+[(va(si, compute, 12 + 6 / 3))] (of)
+[(va(si, compute, 8 + 2 * 5 - 10))] (of)
+[(va(si, compute, 100 - 20 / 4 + 5))] (of)
